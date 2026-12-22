@@ -1,0 +1,16 @@
+C:\temp\CadKode\ConsoleApp1\N288\bin\Debug\net10.0\N288.exe
+C:\temp\CadKode\ConsoleApp1\N288\bin\Debug\net10.0\N288.deps.json
+C:\temp\CadKode\ConsoleApp1\N288\bin\Debug\net10.0\N288.runtimeconfig.json
+C:\temp\CadKode\ConsoleApp1\N288\bin\Debug\net10.0\N288.runtimeconfig.dev.json
+C:\temp\CadKode\ConsoleApp1\N288\bin\Debug\net10.0\N288.dll
+C:\temp\CadKode\ConsoleApp1\N288\bin\Debug\net10.0\N288.pdb
+C:\temp\CadKode\ConsoleApp1\N288\obj\Debug\net10.0\N288.GeneratedMSBuildEditorConfig.editorconfig
+C:\temp\CadKode\ConsoleApp1\N288\obj\Debug\net10.0\N288.AssemblyInfoInputs.cache
+C:\temp\CadKode\ConsoleApp1\N288\obj\Debug\net10.0\N288.AssemblyInfo.cs
+C:\temp\CadKode\ConsoleApp1\N288\obj\Debug\net10.0\N288.csproj.CoreCompileInputs.cache
+C:\temp\CadKode\ConsoleApp1\N288\obj\Debug\net10.0\N288.dll
+C:\temp\CadKode\ConsoleApp1\N288\obj\Debug\net10.0\refint\N288.dll
+C:\temp\CadKode\ConsoleApp1\N288\obj\Debug\net10.0\N288.pdb
+C:\temp\CadKode\ConsoleApp1\N288\obj\Debug\net10.0\N288.genruntimeconfig.cache
+C:\temp\CadKode\ConsoleApp1\N288\obj\Debug\net10.0\ref\N288.dll
+C:\temp\CadKode\ConsoleApp1\N288\obj\Debug\net10.0\N288.csproj.Up2Date

@@ -1,0 +1,15 @@
+<Solution>
+  <Project Path="ConsoleApp1/ConsoleApp1.csproj" />
+  <Project Path="ConsoleApp2/ConsoleApp2.csproj" />
+  <Project Path="N268/N268.csproj" />
+  <Project Path="N283A/N283A.csproj" />
+  <Project Path="N283B/N283B.csproj" />
+  <Project Path="N284A/N284A.csproj" />
+  <Project Path="N284B/N284B.csproj" />
+  <Project Path="N284C/N284C.csproj" />
+  <Project Path="N285A/N285A.csproj" />
+  <Project Path="N285B/N285B.csproj" />
+  <Project Path="N285C/N285C.csproj" />
+  <Project Path="N288/N288.csproj" />
+  <Project Path="Test/Test.csproj" />
+</Solution>
