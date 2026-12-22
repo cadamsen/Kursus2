@@ -11,5 +11,10 @@
   <Project Path="N285B/N285B.csproj" />
   <Project Path="N285C/N285C.csproj" />
   <Project Path="N288/N288.csproj" />
+  <Project Path="N291/N291.csproj" Id="0938fdf0-5176-439a-bd23-721e36f628d5" />
+  <Project Path="N292/N292.csproj" Id="b11753b6-684f-4626-bff8-558fcd234d75" />
+  <Project Path="N295/N295.csproj" Id="a76d216e-5ce2-4a03-9a3c-a9a93fb048e2" />
+  <Project Path="N296/N296.csproj" Id="77e44e11-b9cf-4eb1-8a40-3c75547e60d5" />
+  <Project Path="O293/O293.csproj" Id="0b8987f1-b6b0-46d6-956c-9a6a877b9060" />
   <Project Path="Test/Test.csproj" />
 </Solution>
