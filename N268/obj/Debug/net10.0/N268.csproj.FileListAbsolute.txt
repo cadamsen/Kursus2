@@ -1,0 +1,16 @@
+C:\temp\CadKode\ConsoleApp1\N268\bin\Debug\net10.0\N268.exe
+C:\temp\CadKode\ConsoleApp1\N268\bin\Debug\net10.0\N268.deps.json
+C:\temp\CadKode\ConsoleApp1\N268\bin\Debug\net10.0\N268.runtimeconfig.json
+C:\temp\CadKode\ConsoleApp1\N268\bin\Debug\net10.0\N268.runtimeconfig.dev.json
+C:\temp\CadKode\ConsoleApp1\N268\bin\Debug\net10.0\N268.dll
+C:\temp\CadKode\ConsoleApp1\N268\bin\Debug\net10.0\N268.pdb
+C:\temp\CadKode\ConsoleApp1\N268\obj\Debug\net10.0\N268.GeneratedMSBuildEditorConfig.editorconfig
+C:\temp\CadKode\ConsoleApp1\N268\obj\Debug\net10.0\N268.AssemblyInfoInputs.cache
+C:\temp\CadKode\ConsoleApp1\N268\obj\Debug\net10.0\N268.AssemblyInfo.cs
+C:\temp\CadKode\ConsoleApp1\N268\obj\Debug\net10.0\N268.csproj.CoreCompileInputs.cache
+C:\temp\CadKode\ConsoleApp1\N268\obj\Debug\net10.0\N268.dll
+C:\temp\CadKode\ConsoleApp1\N268\obj\Debug\net10.0\refint\N268.dll
+C:\temp\CadKode\ConsoleApp1\N268\obj\Debug\net10.0\N268.pdb
+C:\temp\CadKode\ConsoleApp1\N268\obj\Debug\net10.0\N268.genruntimeconfig.cache
+C:\temp\CadKode\ConsoleApp1\N268\obj\Debug\net10.0\ref\N268.dll
+C:\temp\CadKode\ConsoleApp1\N268\obj\Debug\net10.0\N268.csproj.Up2Date
