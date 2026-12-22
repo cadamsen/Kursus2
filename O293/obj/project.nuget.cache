@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "DKtFOC9AsJA=",
+  "success": true,
+  "projectFilePath": "C:\\temp\\CadKode\\ConsoleApp1\\O293\\O293.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Developer006\\.nuget\\packages\\dumpify\\0.8.0\\dumpify.0.8.0.nupkg.sha512",
+    "C:\\Users\\Developer006\\.nuget\\packages\\spectre.console\\0.55.2\\spectre.console.0.55.2.nupkg.sha512",
+    "C:\\Users\\Developer006\\.nuget\\packages\\spectre.console.ansi\\0.55.2\\spectre.console.ansi.0.55.2.nupkg.sha512"
+  ],
+  "logs": []
+}
